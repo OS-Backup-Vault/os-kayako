@@ -1,2 +1,1 @@
-BADSING|Nanabosho
-STALKER|Nanabosho
+INTRUDER|Nanabosho

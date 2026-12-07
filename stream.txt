@@ -1,1 +1,1 @@
-RUN|Anubian Nomad
+INTRUDER|Anubian Nomad

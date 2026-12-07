@@ -1,2 +1,2 @@
 STREAMTEXT|Jester_Rue
-WEJOIN|Jester_Rue
+CONFIRMMESSAGE|Jester_Rue

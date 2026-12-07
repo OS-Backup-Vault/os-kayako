@@ -1,2 +1,2 @@
 STREAMTEXT|Jester_Rue
-TURNOFFSTREAM|Jester_Rue
+WEJOIN|Jester_Rue

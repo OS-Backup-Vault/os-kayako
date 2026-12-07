@@ -1,2 +1,1 @@
-STREAMTEXT|Jester_Rue
-CONFIRMMESSAGE|Jester_Rue
+

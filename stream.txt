@@ -1,2 +1,1 @@
-INTRO|ThatDogCoda
-CONFIRMMESSAGE|ThatDogCoda
+HAND|ThatDogCoda
